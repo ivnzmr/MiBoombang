@@ -1,0 +1,549 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|c:\\users\\choga\\desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\baneomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\pathfinding\\baneomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\escenariosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\escenariosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\rankingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\rankingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\regalosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\regalosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\salasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\salasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\trayectoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\pathfinding\\trayectoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\searchparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\pathfinding\\searchparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\posicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\pathfinding\\posicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\pathfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\pathfinding\\pathfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\daily_reward\\codigos_promocionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\manager\\daily_reward\\codigos_promocionales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\minigames\\ringinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\minigames\\ringinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\buyobjectinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\buyobjectinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\catalogobjectinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\catalogobjectinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\escenarioinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\escenarioinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\intercambioinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\intercambioinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\islainstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\instances\\islainstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\bpadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\bpadhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\pinghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\pinghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\interfazhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\interfazhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\time.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:time.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\embeddedassembly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:embeddedassembly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\serverthreads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:server\\serverthreads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\mysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:server\\mysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\minigameshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\minigameshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\flowerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\flowerhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\navigatorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\handler\\navigatorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\packets\\packets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\packets\\packets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\listas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:game\\listas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\forms\\emulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{938054C5-D522-4A63-A61A-5C6C5B7927CE}|BoomBang.csproj|solutionrelative:forms\\emulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RankingsManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\RankingsManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\RankingsManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\RankingsManager.cs",
+              "RelativeToolTip": "game\\manager\\RankingsManager.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:53:26.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegalosManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\RegalosManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\RegalosManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\RegalosManager.cs",
+              "RelativeToolTip": "game\\manager\\RegalosManager.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:53:06.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalasManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\SalasManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\SalasManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\SalasManager.cs",
+              "RelativeToolTip": "game\\manager\\SalasManager.cs",
+              "ViewState": "AgIAAHsBAAAAAAAAAAAYwIIBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:51:32.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CatalogObjectInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\CatalogObjectInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\CatalogObjectInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\CatalogObjectInstance.cs",
+              "RelativeToolTip": "game\\instances\\CatalogObjectInstance.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:46:40.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IntercambioInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\IntercambioInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\IntercambioInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\IntercambioInstance.cs",
+              "RelativeToolTip": "game\\instances\\IntercambioInstance.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:46:17.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "codigos_promocionales.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\daily_reward\\codigos_promocionales.cs",
+              "RelativeDocumentMoniker": "game\\manager\\daily_reward\\codigos_promocionales.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\daily_reward\\codigos_promocionales.cs",
+              "RelativeToolTip": "game\\manager\\daily_reward\\codigos_promocionales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:49.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RingInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\MiniGames\\RingInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\MiniGames\\RingInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\MiniGames\\RingInstance.cs",
+              "RelativeToolTip": "game\\instances\\MiniGames\\RingInstance.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwHQBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:01:54.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EscenariosManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\EscenariosManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\EscenariosManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\EscenariosManager.cs",
+              "RelativeToolTip": "game\\manager\\EscenariosManager.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:19.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaneoManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\BaneoManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\pathfinding\\BaneoManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\BaneoManager.cs",
+              "RelativeToolTip": "game\\manager\\pathfinding\\BaneoManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:44.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BuyObjectInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\BuyObjectInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\BuyObjectInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\BuyObjectInstance.cs",
+              "RelativeToolTip": "game\\instances\\BuyObjectInstance.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:46:47.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Posicion.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\Posicion.cs",
+              "RelativeDocumentMoniker": "game\\manager\\pathfinding\\Posicion.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\Posicion.cs",
+              "RelativeToolTip": "game\\manager\\pathfinding\\Posicion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:48:59.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\SessionManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\SessionManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\SessionManager.cs",
+              "RelativeToolTip": "game\\manager\\SessionManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:51:21.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchParameters.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\SearchParameters.cs",
+              "RelativeDocumentMoniker": "game\\manager\\pathfinding\\SearchParameters.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\SearchParameters.cs",
+              "RelativeToolTip": "game\\manager\\pathfinding\\SearchParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:31.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Trayectoria.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\Trayectoria.cs",
+              "RelativeDocumentMoniker": "game\\manager\\pathfinding\\Trayectoria.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\Trayectoria.cs",
+              "RelativeToolTip": "game\\manager\\pathfinding\\Trayectoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:23.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserManager.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\UserManager.cs",
+              "RelativeDocumentMoniker": "game\\manager\\UserManager.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\UserManager.cs",
+              "RelativeToolTip": "game\\manager\\UserManager.cs",
+              "ViewState": "AgIAAMkCAAAAAAAAAAAuwIwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:24:03.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IslaInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\IslaInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\IslaInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\IslaInstance.cs",
+              "RelativeToolTip": "game\\instances\\IslaInstance.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:46:06.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BPadHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\BPadHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\BPadHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\BPadHandler.cs",
+              "RelativeToolTip": "game\\handler\\BPadHandler.cs",
+              "ViewState": "AgIAADUCAAAAAAAAAAAIwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:45:01.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PingHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\PingHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\PingHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\PingHandler.cs",
+              "RelativeToolTip": "game\\handler\\PingHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T01:44:43.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PathFinder.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\PathFinder.cs",
+              "RelativeDocumentMoniker": "game\\manager\\pathfinding\\PathFinder.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\manager\\pathfinding\\PathFinder.cs",
+              "RelativeToolTip": "game\\manager\\pathfinding\\PathFinder.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:25:37.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InterfazHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\InterfazHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\InterfazHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\InterfazHandler.cs",
+              "RelativeToolTip": "game\\handler\\InterfazHandler.cs",
+              "ViewState": "AgIAAEsIAAAAAAAAAAAuwOsEAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:52:51.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:30:49.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MiniGamesHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\MiniGamesHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\MiniGamesHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\MiniGamesHandler.cs",
+              "RelativeToolTip": "game\\handler\\MiniGamesHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:00:35.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ServerThreads.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\ServerThreads.cs",
+              "RelativeDocumentMoniker": "server\\ServerThreads.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\ServerThreads.cs",
+              "RelativeToolTip": "server\\ServerThreads.cs",
+              "ViewState": "AgIAACgCAAAAAAAAAAAgwJkBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:24:19.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EscenarioInstance.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\EscenarioInstance.cs",
+              "RelativeDocumentMoniker": "game\\instances\\EscenarioInstance.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\instances\\EscenarioInstance.cs",
+              "RelativeToolTip": "game\\instances\\EscenarioInstance.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:17:55.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NavigatorHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\NavigatorHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\NavigatorHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\NavigatorHandler.cs",
+              "RelativeToolTip": "game\\handler\\NavigatorHandler.cs",
+              "ViewState": "AgIAALIBAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:00:49.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmbeddedAssembly.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\EmbeddedAssembly.cs",
+              "RelativeDocumentMoniker": "EmbeddedAssembly.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\EmbeddedAssembly.cs",
+              "RelativeToolTip": "EmbeddedAssembly.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:30:37.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Time.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Time.cs",
+              "RelativeDocumentMoniker": "Time.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Time.cs",
+              "RelativeToolTip": "Time.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:30:51.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "mysql.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\mysql.cs",
+              "RelativeDocumentMoniker": "server\\mysql.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\server\\mysql.cs",
+              "RelativeToolTip": "server\\mysql.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T00:53:08.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\LoginHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\LoginHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\LoginHandler.cs",
+              "RelativeToolTip": "game\\handler\\LoginHandler.cs",
+              "ViewState": "AgIAABUBAAAAAAAAAAAUwBsBAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:23:15.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FlowerHandler.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\FlowerHandler.cs",
+              "RelativeDocumentMoniker": "game\\handler\\FlowerHandler.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\handler\\FlowerHandler.cs",
+              "RelativeToolTip": "game\\handler\\FlowerHandler.cs",
+              "ViewState": "AgIAAKwCAAAAAAAAAAAowBECAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:19:11.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Packets.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\packets\\Packets.cs",
+              "RelativeDocumentMoniker": "game\\packets\\Packets.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\packets\\Packets.cs",
+              "RelativeToolTip": "game\\packets\\Packets.cs",
+              "ViewState": "AgIAAAsFAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:31:07.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "listas.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\listas.cs",
+              "RelativeDocumentMoniker": "game\\listas.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\game\\listas.cs",
+              "RelativeToolTip": "game\\listas.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:24:11.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Emulator.cs",
+              "DocumentMoniker": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Forms\\Emulator.cs",
+              "RelativeDocumentMoniker": "Forms\\Emulator.cs",
+              "ToolTip": "C:\\Users\\choga\\Desktop\\boombang-2009-emulator-main\\Forms\\Emulator.cs",
+              "RelativeToolTip": "Forms\\Emulator.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T22:23:35.125Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

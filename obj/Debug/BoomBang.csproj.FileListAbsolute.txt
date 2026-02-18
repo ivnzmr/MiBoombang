@@ -1,0 +1,10 @@
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.csproj.AssemblyReference.cache
+C:\Users\choga\Desktop\boombang-2009-emulator-main\bin\Debug\BoomBang.exe.config
+C:\Users\choga\Desktop\boombang-2009-emulator-main\bin\Debug\BoomBang.exe
+C:\Users\choga\Desktop\boombang-2009-emulator-main\bin\Debug\BoomBang.pdb
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.Forms.Emulator.resources
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.csproj.GenerateResource.cache
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.csproj.CoreCompileInputs.cache
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.exe
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.pdb
+C:\Users\choga\Desktop\boombang-2009-emulator-main\obj\Debug\BoomBang.exe.config
